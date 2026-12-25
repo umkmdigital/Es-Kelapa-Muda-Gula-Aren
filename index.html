@@ -5,10 +5,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Es Kelapa Muda Gula Aren</title>
-
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Nikmati kesegaran Es Kelapa Muda Gula Aren, Es Kelapa Susu, dan Dawegan. Pesan sekarang melalui WhatsApp.">
 
   <style>
+    :root {
+      --green: #176B45;
+      --dark-green: #10452F;
+      --brown: #754523;
+      --cream: #FFF4DF;
+      --light-green: #D9E8C9;
+      --white: #FFFFFF;
+    }
+
     * {
       margin: 0;
       padding: 0;
@@ -17,47 +25,47 @@
     }
 
     body {
-      font-family: 'Poppins', sans-serif;
-      background: #FFF8E9;
-      color: #263D2E;
+      font-family: Arial, sans-serif;
+      background: var(--cream);
+      color: #26352B;
+      line-height: 1.6;
     }
 
     header {
-      background: #174B35;
+      background: var(--green);
       color: white;
-      padding: 17px 8%;
+      padding: 16px 7%;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 15px;
+      gap: 12px;
     }
 
     .logo {
-      font-size: 20px;
-      font-weight: 800;
+      font-size: 21px;
+      font-weight: bold;
     }
 
     nav a {
       color: white;
       text-decoration: none;
-      margin-left: 20px;
-      font-size: 13px;
-      font-weight: 500;
+      margin-left: 18px;
+      font-size: 14px;
     }
 
     nav a:hover {
-      color: #E7C58A;
+      color: #F5D58A;
     }
 
     .hero {
-      min-height: 520px;
-      padding: 75px 8%;
+      min-height: 490px;
+      padding: 65px 7%;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 40px;
-      background: linear-gradient(120deg, #FFF8E9, #E4F0DF);
+      gap: 35px;
+      background: linear-gradient(120deg, #E8F0D9, #FFF4DF);
     }
 
     .hero-text {
@@ -65,51 +73,50 @@
     }
 
     .hero-text small {
-      color: #9A5B2E;
-      font-weight: 700;
+      color: var(--brown);
+      font-weight: bold;
       letter-spacing: 2px;
     }
 
     .hero h1 {
-      font-size: 43px;
-      line-height: 1.25;
-      color: #174B35;
+      font-size: 45px;
+      color: var(--dark-green);
+      line-height: 1.2;
       margin: 15px 0;
     }
 
     .hero p {
-      line-height: 1.8;
-      color: #526456;
       margin-bottom: 25px;
+      color: #536052;
     }
 
     .hero img {
       width: 43%;
       max-width: 480px;
-      height: 350px;
+      height: 340px;
       object-fit: cover;
       border-radius: 25px;
-      box-shadow: 0 12px 30px #174b3530;
+      box-shadow: 0 12px 30px #0002;
     }
 
     .btn {
       display: inline-block;
-      background: #9A5B2E;
+      background: var(--green);
       color: white;
-      text-decoration: none;
       padding: 13px 23px;
       border-radius: 30px;
-      font-weight: 600;
-      transition: .3s;
+      text-decoration: none;
+      font-weight: bold;
+      transition: .2s;
     }
 
     .btn:hover {
-      background: #174B35;
-      transform: translateY(-3px);
+      background: var(--dark-green);
+      transform: translateY(-2px);
     }
 
     section {
-      padding: 65px 8%;
+      padding: 65px 7%;
     }
 
     .section-title {
@@ -118,14 +125,13 @@
     }
 
     .section-title h2 {
-      color: #174B35;
-      font-size: 29px;
-      margin-bottom: 10px;
+      color: var(--dark-green);
+      font-size: 30px;
     }
 
     .section-title p {
-      color: #718071;
-      font-size: 14px;
+      color: #687368;
+      margin-top: 8px;
     }
 
     .about {
@@ -136,27 +142,26 @@
 
     .about img {
       width: 42%;
-      height: 300px;
+      height: 280px;
       object-fit: cover;
       border-radius: 20px;
     }
 
     .about-text {
       flex: 1;
-      line-height: 1.9;
-      color: #526456;
     }
 
     .about-text h2 {
-      color: #174B35;
+      color: var(--dark-green);
       margin-bottom: 15px;
+      font-size: 29px;
     }
 
     .products {
-      background: #F1EBDD;
+      background: #F1F5E9;
     }
 
-    .product-grid {
+    .product-list {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 25px;
@@ -166,12 +171,12 @@
       background: white;
       border-radius: 18px;
       overflow: hidden;
-      box-shadow: 0 6px 20px #00000010;
-      transition: .3s;
+      box-shadow: 0 5px 18px #00000012;
+      transition: .2s;
     }
 
     .product-card:hover {
-      transform: translateY(-7px);
+      transform: translateY(-5px);
     }
 
     .product-card img {
@@ -186,108 +191,83 @@
     }
 
     .product-info h3 {
-      color: #174B35;
+      color: var(--dark-green);
       margin-bottom: 8px;
     }
 
-    .product-info p {
-      color: #718071;
-      font-size: 13px;
-      line-height: 1.6;
-      min-height: 42px;
-    }
-
     .price {
-      color: #9A5B2E;
-      font-size: 19px;
-      font-weight: 800;
-      margin: 13px 0;
+      color: var(--brown);
+      font-size: 22px;
+      font-weight: bold;
+      margin: 10px 0 15px;
     }
 
     .product-info .btn {
-      font-size: 13px;
-      padding: 10px 18px;
+      padding: 10px 20px;
+      font-size: 14px;
     }
 
-    .flavor {
-      text-align: center;
-      background: #174B35;
+    .promo {
+      background: var(--green);
       color: white;
+      text-align: center;
+      padding: 50px 7%;
     }
 
-    .flavor h2 {
-      font-size: 28px;
-      margin-bottom: 15px;
+    .promo h2 {
+      font-size: 29px;
+      margin-bottom: 10px;
     }
 
-    .flavor p {
-      color: #E5EBDD;
-      line-height: 1.8;
+    .promo p {
+      margin-bottom: 20px;
     }
 
-    .flavor-list {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 15px;
-      margin-top: 25px;
-    }
-
-    .flavor-list span {
-      background: #FFFFFF20;
-      border: 1px solid #FFFFFF50;
-      padding: 12px 22px;
-      border-radius: 30px;
-      font-weight: 600;
+    .promo .btn {
+      background: var(--cream);
+      color: var(--green);
     }
 
     .contact {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 35px;
-      align-items: center;
+      text-align: center;
     }
 
-    .contact h2 {
-      color: #174B35;
-      margin-bottom: 15px;
-    }
-
-    .contact p {
-      line-height: 2;
-      color: #526456;
-    }
-
-    .contact-box {
+    .contact-info {
       background: white;
-      padding: 28px;
+      max-width: 650px;
+      margin: auto;
+      padding: 30px;
       border-radius: 18px;
-      box-shadow: 0 5px 20px #00000010;
+      box-shadow: 0 5px 18px #00000010;
     }
 
-    .contact-box .btn {
-      margin-top: 18px;
+    .contact-info p {
+      margin: 12px 0;
+    }
+
+    .contact-info strong {
+      color: var(--dark-green);
     }
 
     footer {
-      background: #123B2A;
+      background: var(--dark-green);
       color: white;
       text-align: center;
-      padding: 25px 15px;
-      font-size: 13px;
+      padding: 22px;
+      font-size: 14px;
     }
 
-    .floating-wa {
+    .wa-float {
       position: fixed;
-      bottom: 22px;
       right: 22px;
+      bottom: 22px;
       background: #25D366;
       color: white;
       text-decoration: none;
-      padding: 14px 20px;
+      padding: 13px 20px;
       border-radius: 40px;
-      font-weight: 700;
-      box-shadow: 0 5px 15px #00000030;
+      font-weight: bold;
+      box-shadow: 0 4px 12px #0003;
       z-index: 10;
     }
 
@@ -308,19 +288,20 @@
       }
 
       .hero h1 {
-        font-size: 32px;
+        font-size: 34px;
       }
 
       .hero img, .about img {
         width: 100%;
+        max-width: 500px;
       }
 
-      .product-grid {
+      .product-list {
         grid-template-columns: 1fr;
       }
 
-      .contact {
-        grid-template-columns: 1fr;
+      section {
+        padding: 48px 6%;
       }
     }
   </style>
@@ -328,60 +309,54 @@
 
 <body>
 
-  <!-- HEADER -->
   <header>
-    <div class="logo">🥥 Es Kelapa Muda</div>
+    <div class="logo">🥥 Es Kelapa Muda Gula Aren</div>
     <nav>
       <a href="#beranda">Beranda</a>
-      <a href="#tentang">Tentang</a>
-      <a href="#produk">Menu</a>
+      <a href="#profil">Profil</a>
+      <a href="#produk">Produk</a>
       <a href="#kontak">Kontak</a>
     </nav>
   </header>
 
-  <!-- HERO -->
-  <div class="hero" id="beranda">
+  <!-- BERANDA -->
+  <section class="hero" id="beranda">
     <div class="hero-text">
-      <small>SEGAR • ALAMI • NIKMAT</small>
-      <h1>Kesegaran Kelapa Muda dengan Manisnya Gula Aren!</h1>
+      <small>SEGAR • MANIS • MENYEGARKAN</small>
+      <h1>Segarnya Kelapa Muda, Nikmatnya Gula Aren!</h1>
       <p>
-        Nikmati kesegaran es kelapa muda dengan pilihan menu
-        yang nikmat dan menyegarkan. Cocok untuk menemani
-        aktivitas dan menghilangkan dahaga.
+        Nikmati kesegaran kelapa muda dengan pilihan rasa yang nikmat.
+        Cocok menemani aktivitas dan menjadi pelepas dahaga setiap hari.
       </p>
       <a class="btn"
-         href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20es%20kelapa%20muda."
-         target="_blank">
+         href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20es%20kelapa%20muda.">
         Pesan Sekarang
       </a>
     </div>
 
     <img
-      src="https://images.unsplash.com/photo-1525385133512-2f3bdd039054?w=900"
-      alt="Minuman kelapa muda segar">
-  </div>
+      src="Muda Kelapa.jpg"
+      alt="Minuman kelapa segar">
+  </section>
 
   <!-- PROFIL USAHA -->
-  <section id="tentang">
+  <section id="profil">
     <div class="about">
       <img
-        src="https://images.unsplash.com/photo-1553909489-cd47e0ef937f?w=900"
+        src="Kelapa Muda.jpg"
         alt="Kelapa muda segar">
 
       <div class="about-text">
         <h2>Tentang Usaha Kami</h2>
         <p>
-          Es Kelapa Muda Gula Aren merupakan usaha minuman
-          yang menawarkan kesegaran kelapa muda dengan cita
-          rasa manis alami dari gula aren. Kami menyediakan
-          beberapa pilihan minuman yang cocok dinikmati saat
-          cuaca panas maupun saat bersantai.
+          Es Kelapa Muda Gula Aren merupakan usaha minuman segar
+          yang menawarkan berbagai olahan kelapa muda dengan cita
+          rasa yang nikmat dan menyegarkan.
         </p>
         <p>
-          Dengan pilihan menu yang sederhana dan harga
-          terjangkau, kami ingin memberikan pengalaman
-          menikmati minuman kelapa yang segar dan nikmat
-          bagi setiap pelanggan.
+          Kami menyediakan pilihan minuman mulai dari es kelapa muda
+          gula aren, es kelapa susu, hingga dawegan. Dengan harga
+          yang terjangkau, minuman ini cocok dinikmati kapan saja.
         </p>
       </div>
     </div>
@@ -394,67 +369,52 @@
       <p>Pilih minuman favoritmu dan nikmati kesegarannya!</p>
     </div>
 
-    <div class="product-grid">
+    <div class="product-list">
 
-      <!-- PRODUK 1 -->
       <div class="product-card">
         <img
-          src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=800"
+          src="Gula Aren.jpg"
           alt="Es Kelapa Muda Gula Aren">
 
         <div class="product-info">
           <h3>Es Kelapa Muda Gula Aren</h3>
-          <p>
-            Perpaduan kelapa muda segar dengan manis
-            dan aroma khas gula aren.
-          </p>
-          <div class="price">Rp7.000 – Rp9.000</div>
+          <p>Kelapa muda segar dengan perpaduan manis alami gula aren.</p>
+          <div class="price">Rp8.000</div>
           <a class="btn"
-             href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20Es%20Kelapa%20Muda%20Gula%20Aren."
-             target="_blank">
-            Pesan Menu
+             href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20Es%20Kelapa%20Muda%20Gula%20Aren.">
+            Pesan Produk
           </a>
         </div>
       </div>
 
-      <!-- PRODUK 2 -->
       <div class="product-card">
         <img
-          src="https://images.unsplash.com/photo-1547595628-c61a29f496f0?w=800"
+          src="ES Susu.jpg"
           alt="Es Kelapa Susu">
 
         <div class="product-info">
           <h3>Es Kelapa Susu</h3>
-          <p>
-            Kesegaran kelapa muda yang dipadukan
-            dengan rasa susu yang lembut.
-          </p>
-          <div class="price">Rp7.000 – Rp9.000</div>
+          <p>Perpaduan kelapa muda dan susu dengan rasa manis dan creamy.</p>
+          <div class="price">Rp8.000</div>
           <a class="btn"
-             href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20Es%20Kelapa%20Susu."
-             target="_blank">
-            Pesan Menu
+             href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20Es%20Kelapa%20Susu.">
+            Pesan Produk
           </a>
         </div>
       </div>
 
-      <!-- PRODUK 3 -->
       <div class="product-card">
         <img
-          src="https://images.unsplash.com/photo-1580984969071-a8da5656c2fb?w=800"
+          src="Dawegan.jpg"
           alt="Dawegan">
 
         <div class="product-info">
           <h3>Dawegan</h3>
-          <p>
-            Kelapa muda segar dengan air kelapa
-            alami yang menyegarkan.
-          </p>
-          <div class="price">Rp7.000 – Rp9.000</div>
+          <p>Kelapa muda segar dengan sensasi alami yang menyegarkan.</p>
+          <div class="price">Rp9.000</div>
           <a class="btn"
-             href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20Dawegan."
-             target="_blank">
-            Pesan Menu
+             href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20Dawegan.">
+            Pesan Produk
           </a>
         </div>
       </div>
@@ -462,75 +422,56 @@
     </div>
   </section>
 
-  <!-- KEUNGGULAN -->
-  <section class="flavor">
-    <h2>Kesegaran dalam Setiap Sajian</h2>
-    <p>
-      Pilihan minuman kelapa muda dengan rasa yang nikmat,
-      menyegarkan, dan harga yang ramah di kantong.
-    </p>
-
-    <div class="flavor-list">
-      <span>🥥 Kelapa Muda</span>
-      <span>🍯 Gula Aren</span>
-      <span>🥛 Susu</span>
-      <span>🧊 Es Segar</span>
-    </div>
+  <!-- PROMOSI -->
+  <section class="promo">
+    <h2>Haus? Saatnya Nikmati Kesegaran Kelapa Muda!</h2>
+    <p>Harga terjangkau, rasa nikmat, dan cocok untuk menemani harimu.</p>
+    <a class="btn"
+       href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20menu.">
+      Hubungi Kami
+    </a>
   </section>
 
   <!-- KONTAK -->
-  <section id="kontak">
+  <section class="contact" id="kontak">
     <div class="section-title">
-      <h2>Hubungi dan Kunjungi Kami</h2>
-      <p>Kami siap melayani pesanan Anda!</p>
+      <h2>Hubungi Kami</h2>
+      <p>Kami siap melayani pesananmu!</p>
     </div>
 
-    <div class="contact">
-      <div>
-        <h2>Es Kelapa Muda Gula Aren</h2>
-        <p>
-          📍 Alamat: Jalan Genteng, Tanjungsari<br>
-          📱 WhatsApp: 082320419394<br>
-          🥥 Menu: Es Kelapa Muda Gula Aren,
-          Es Kelapa Susu, dan Dawegan.
-        </p>
-      </div>
+    <div class="contact-info">
+      <p>🥥 <strong>Nama Usaha:</strong><br>Es Kelapa Muda Gula Aren</p>
 
-      <div class="contact-box">
-        <h3>Ingin Menikmati Kesegarannya?</h3>
-        <p>
-          Hubungi kami melalui WhatsApp untuk
-          menanyakan menu dan melakukan pemesanan.
-        </p>
+      <p>📱 <strong>WhatsApp:</strong><br>082320419394</p>
 
+      <p>📍 <strong>Alamat:</strong><br>Jalan Genteng, Tanjungsari</p>
+
+      <p>
         <a class="btn"
-           href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20menu%20Es%20Kelapa%20Muda."
-           target="_blank">
-          Chat WhatsApp
-        </a>
-
-        <br><br>
-
-        <a class="btn"
-           href="https://www.google.com/maps/search/?api=1&query=Jalan+Genteng+Tanjungsari"
+           href="https://www.google.com/maps/search/?api=1&query=Jalan+Genteng+Tanjungsari+Sumedang"
            target="_blank">
           Lihat Lokasi
         </a>
-      </div>
+      </p>
+
+      <p>
+        <a class="btn"
+           href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan.">
+          Pesan Melalui WhatsApp
+        </a>
+      </p>
     </div>
   </section>
 
-  <!-- FOOTER -->
   <footer>
-    <p>© 2026 Es Kelapa Muda Gula Aren.</p>
-    <p>Segarnya Kelapa Muda, Nikmatnya Setiap Tegukan 🥥</p>
+    <p>© 2026 Es Kelapa Muda Gula Aren. Semua Hak Dilindungi.</p>
+    <p>Segar Kelapanya, Nikmat Rasanya!</p>
   </footer>
 
   <!-- TOMBOL WHATSAPP MELAYANG -->
-  <a class="floating-wa"
-     href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan."
-     target="_blank">
-    WhatsApp
+  <a class="wa-float"
+     href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan.">
+    ☎ WhatsApp
   </a>
 
 </body>
