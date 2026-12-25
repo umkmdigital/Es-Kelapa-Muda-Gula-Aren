@@ -4,24 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Es Teh Pribumi Cabang Karasak</title>
-  <meta name="description" content="Nikmati kesegaran Es Teh Pribumi Cabang Karasak. Banyak pilihan rasa dengan harga mulai Rp3.000.">
+  <title>Es Kelapa Muda Gula Aren</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
-    :root {
-      --green: #174d35;
-      --green-dark: #103824;
-      --green-light: #e8f0e5;
-      --cream: #fbf6e9;
-      --yellow: #e9a52b;
-      --text: #26352b;
-      --white: #ffffff;
-    }
-
     * {
       margin: 0;
       padding: 0;
@@ -30,411 +17,310 @@
     }
 
     body {
-      font-family: 'DM Sans', sans-serif;
-      background: var(--cream);
-      color: var(--text);
-      line-height: 1.6;
+      font-family: 'Poppins', sans-serif;
+      background: #FFF8E9;
+      color: #263D2E;
     }
 
-    a {
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1120px, 90%);
-      margin: auto;
-    }
-
-    /* NAVBAR */
     header {
-      background: var(--green);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 3px 15px #00000015;
-    }
-
-    nav {
-      min-height: 76px;
+      background: #174B35;
+      color: white;
+      padding: 17px 8%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 20px;
+      flex-wrap: wrap;
+      gap: 15px;
     }
 
     .logo {
-      color: white;
       font-size: 20px;
-      font-weight: 700;
+      font-weight: 800;
     }
 
-    .logo span {
-      color: var(--yellow);
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 25px;
-      list-style: none;
-    }
-
-    .nav-links a {
+    nav a {
       color: white;
-      font-size: 14px;
-      font-weight: 600;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 13px;
+      font-weight: 500;
     }
 
-    .nav-links a:hover {
-      color: var(--yellow);
+    nav a:hover {
+      color: #E7C58A;
     }
 
-    /* HERO */
     .hero {
-      background: var(--green);
-      color: white;
-      padding: 75px 0 90px;
-      overflow: hidden;
-    }
-
-    .hero-content {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
+      min-height: 520px;
+      padding: 75px 8%;
+      display: flex;
       align-items: center;
-      gap: 50px;
+      justify-content: space-between;
+      gap: 40px;
+      background: linear-gradient(120deg, #FFF8E9, #E4F0DF);
     }
 
-    .tagline {
-      color: var(--yellow);
+    .hero-text {
+      max-width: 540px;
+    }
+
+    .hero-text small {
+      color: #9A5B2E;
       font-weight: 700;
       letter-spacing: 2px;
-      text-transform: uppercase;
-      font-size: 13px;
     }
 
     .hero h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(38px, 5vw, 60px);
-      line-height: 1.15;
-      margin: 18px 0;
-    }
-
-    .hero h1 span {
-      color: var(--yellow);
+      font-size: 43px;
+      line-height: 1.25;
+      color: #174B35;
+      margin: 15px 0;
     }
 
     .hero p {
-      color: #e4eee5;
+      line-height: 1.8;
+      color: #526456;
+      margin-bottom: 25px;
+    }
+
+    .hero img {
+      width: 43%;
       max-width: 480px;
-      margin-bottom: 28px;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 25px;
+      box-shadow: 0 12px 30px #174b3530;
     }
 
     .btn {
       display: inline-block;
-      padding: 13px 25px;
+      background: #9A5B2E;
+      color: white;
+      text-decoration: none;
+      padding: 13px 23px;
       border-radius: 30px;
-      background: var(--yellow);
-      color: var(--green-dark);
-      font-weight: 700;
+      font-weight: 600;
       transition: .3s;
     }
 
     .btn:hover {
+      background: #174B35;
       transform: translateY(-3px);
-      background: #ffc451;
     }
 
-    .hero-image img {
-      width: 100%;
-      height: 430px;
-      object-fit: cover;
-      border-radius: 45% 45% 20px 20px;
-      border: 7px solid #ffffff25;
-    }
-
-    /* GENERAL SECTION */
     section {
-      padding: 75px 0;
+      padding: 65px 8%;
     }
 
     .section-title {
       text-align: center;
-      margin-bottom: 40px;
-    }
-
-    .section-title small {
-      color: #a56d14;
-      font-weight: 700;
-      letter-spacing: 2px;
-      text-transform: uppercase;
+      margin-bottom: 35px;
     }
 
     .section-title h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 36px;
-      color: var(--green);
-      margin-top: 8px;
+      color: #174B35;
+      font-size: 29px;
+      margin-bottom: 10px;
     }
 
     .section-title p {
-      color: #68746a;
-      margin-top: 8px;
+      color: #718071;
+      font-size: 14px;
     }
 
-    /* ABOUT */
-    .about-content {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 45px;
+    .about {
+      display: flex;
       align-items: center;
+      gap: 40px;
     }
 
-    .about-image img {
-      width: 100%;
-      height: 350px;
+    .about img {
+      width: 42%;
+      height: 300px;
       object-fit: cover;
       border-radius: 20px;
     }
 
+    .about-text {
+      flex: 1;
+      line-height: 1.9;
+      color: #526456;
+    }
+
     .about-text h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 34px;
-      color: var(--green);
+      color: #174B35;
       margin-bottom: 15px;
     }
 
-    .about-text p {
-      color: #647064;
-      margin-bottom: 15px;
+    .products {
+      background: #F1EBDD;
     }
 
-    .about-points {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 20px;
-    }
-
-    .point {
-      background: var(--green-light);
-      color: var(--green);
-      padding: 9px 15px;
-      border-radius: 30px;
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    /* MENU */
-    .menu-section {
-      background: #f0f3e9;
-    }
-
-    .menu-grid {
+    .product-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 22px;
-    }
-
-    .menu-card {
-      background: white;
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 5px 20px #173d2510;
-      transition: .3s;
-    }
-
-    .menu-card:hover {
-      transform: translateY(-7px);
-      box-shadow: 0 12px 25px #173d2520;
-    }
-
-    .menu-card img {
-      width: 100%;
-      height: 185px;
-      object-fit: cover;
-    }
-
-    .menu-info {
-      padding: 17px;
-    }
-
-    .menu-info h3 {
-      color: var(--green);
-      font-size: 17px;
-      margin-bottom: 5px;
-    }
-
-    .menu-info p {
-      color: #7a847b;
-      font-size: 13px;
-      min-height: 40px;
-    }
-
-    .price {
-      color: #b77913;
-      font-weight: 700;
-      font-size: 19px;
-      margin: 12px 0;
-    }
-
-    .order-small {
-      display: block;
-      text-align: center;
-      background: var(--green);
-      color: white;
-      padding: 9px;
-      border-radius: 25px;
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    .order-small:hover {
-      background: var(--yellow);
-      color: var(--green-dark);
-    }
-
-    /* PROMO */
-    .promo {
-      background: var(--green);
-      color: white;
-      text-align: center;
-      padding: 55px 20px;
-      border-radius: 25px;
-    }
-
-    .promo h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 34px;
-      margin-bottom: 12px;
-    }
-
-    .promo p {
-      color: #e4eee5;
-      margin-bottom: 22px;
-    }
-
-    /* CONTACT */
-    .contact-content {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(3, 1fr);
       gap: 25px;
     }
 
-    .contact-card {
+    .product-card {
       background: white;
       border-radius: 18px;
-      padding: 28px;
-      box-shadow: 0 5px 20px #173d2510;
+      overflow: hidden;
+      box-shadow: 0 6px 20px #00000010;
+      transition: .3s;
     }
 
-    .contact-card h3 {
-      color: var(--green);
+    .product-card:hover {
+      transform: translateY(-7px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .product-info h3 {
+      color: #174B35;
+      margin-bottom: 8px;
+    }
+
+    .product-info p {
+      color: #718071;
+      font-size: 13px;
+      line-height: 1.6;
+      min-height: 42px;
+    }
+
+    .price {
+      color: #9A5B2E;
+      font-size: 19px;
+      font-weight: 800;
+      margin: 13px 0;
+    }
+
+    .product-info .btn {
+      font-size: 13px;
+      padding: 10px 18px;
+    }
+
+    .flavor {
+      text-align: center;
+      background: #174B35;
+      color: white;
+    }
+
+    .flavor h2 {
+      font-size: 28px;
       margin-bottom: 15px;
     }
 
-    .contact-card p {
-      margin-bottom: 12px;
-      color: #647064;
+    .flavor p {
+      color: #E5EBDD;
+      line-height: 1.8;
     }
 
-    .contact-card strong {
-      color: var(--green);
+    .flavor-list {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 25px;
     }
 
-    /* FOOTER */
+    .flavor-list span {
+      background: #FFFFFF20;
+      border: 1px solid #FFFFFF50;
+      padding: 12px 22px;
+      border-radius: 30px;
+      font-weight: 600;
+    }
+
+    .contact {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: center;
+    }
+
+    .contact h2 {
+      color: #174B35;
+      margin-bottom: 15px;
+    }
+
+    .contact p {
+      line-height: 2;
+      color: #526456;
+    }
+
+    .contact-box {
+      background: white;
+      padding: 28px;
+      border-radius: 18px;
+      box-shadow: 0 5px 20px #00000010;
+    }
+
+    .contact-box .btn {
+      margin-top: 18px;
+    }
+
     footer {
-      background: var(--green-dark);
+      background: #123B2A;
       color: white;
       text-align: center;
-      padding: 28px 15px;
+      padding: 25px 15px;
       font-size: 13px;
     }
 
-    footer span {
-      color: var(--yellow);
-    }
-
-    .wa-float {
+    .floating-wa {
       position: fixed;
-      right: 22px;
       bottom: 22px;
-      background: #20c767;
+      right: 22px;
+      background: #25D366;
       color: white;
+      text-decoration: none;
       padding: 14px 20px;
       border-radius: 40px;
       font-weight: 700;
-      box-shadow: 0 5px 20px #0003;
-      z-index: 99;
+      box-shadow: 0 5px 15px #00000030;
+      z-index: 10;
     }
 
-    /* RESPONSIVE */
-    @media (max-width: 850px) {
-      .menu-grid {
-        grid-template-columns: repeat(2, 1fr);
+    @media (max-width: 768px) {
+      header {
+        justify-content: center;
+        text-align: center;
       }
 
-      .hero-content,
-      .about-content,
-      .contact-content {
+      nav a {
+        margin: 0 7px;
+        font-size: 12px;
+      }
+
+      .hero, .about {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .hero img, .about img {
+        width: 100%;
+      }
+
+      .product-grid {
         grid-template-columns: 1fr;
       }
 
-      .hero-image {
-        max-width: 550px;
-        margin: auto;
-      }
-
-      .hero-image img {
-        height: 350px;
-      }
-    }
-
-    @media (max-width: 550px) {
-      .nav-links {
-        gap: 12px;
-      }
-
-      .nav-links a {
-        font-size: 11px;
-      }
-
-      .logo {
-        font-size: 15px;
-      }
-
-      .hero {
-        padding: 55px 0;
-      }
-
-      .menu-grid {
-        gap: 12px;
-      }
-
-      .menu-card img {
-        height: 135px;
-      }
-
-      .menu-info {
-        padding: 12px;
-      }
-
-      .menu-info h3 {
-        font-size: 14px;
-      }
-
-      .menu-info p {
-        font-size: 11px;
-      }
-
-      .price {
-        font-size: 16px;
-      }
-
-      .section-title h2 {
-        font-size: 29px;
-      }
-
-      .about-text h2 {
-        font-size: 29px;
+      .contact {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -442,253 +328,208 @@
 
 <body>
 
-  <!-- NAVBAR -->
+  <!-- HEADER -->
   <header>
-    <div class="container">
-      <nav>
-        <a href="#home" class="logo">ES TEH <span>PRIBUMI</span></a>
-
-        <ul class="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">Profil</a></li>
-          <li><a href="#menu">Menu</a></li>
-          <li><a href="#contact">Kontak</a></li>
-        </ul>
-      </nav>
-    </div>
+    <div class="logo">🥥 Es Kelapa Muda</div>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#produk">Menu</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
   </header>
 
   <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="container hero-content">
-      <div>
-        <div class="tagline">Segarnya Bikin Hari Ceria!</div>
-
-        <h1>
-          Nikmati Segarnya
-          <span>Es Teh Pribumi</span>
-        </h1>
-
-        <p>
-          Temukan kesegaran dalam setiap tegukan.
-          Beragam pilihan es teh dengan harga bersahabat
-          untuk menemani aktivitas sehari-hari.
-        </p>
-
-        <a href="#menu" class="btn">Lihat Menu Kami</a>
-      </div>
-
-      <div class="hero-image">
-        <img
-          src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=85"
-          alt="Segelas es teh segar">
-      </div>
+  <div class="hero" id="beranda">
+    <div class="hero-text">
+      <small>SEGAR • ALAMI • NIKMAT</small>
+      <h1>Kesegaran Kelapa Muda dengan Manisnya Gula Aren!</h1>
+      <p>
+        Nikmati kesegaran es kelapa muda dengan pilihan menu
+        yang nikmat dan menyegarkan. Cocok untuk menemani
+        aktivitas dan menghilangkan dahaga.
+      </p>
+      <a class="btn"
+         href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20es%20kelapa%20muda."
+         target="_blank">
+        Pesan Sekarang
+      </a>
     </div>
-  </section>
+
+    <img
+      src="https://images.unsplash.com/photo-1525385133512-2f3bdd039054?w=900"
+      alt="Minuman kelapa muda segar">
+  </div>
 
   <!-- PROFIL USAHA -->
-  <section id="about">
-    <div class="container about-content">
-      <div class="about-image">
-        <img
-          src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1000&q=85"
-          alt="Minuman teh segar">
-      </div>
+  <section id="tentang">
+    <div class="about">
+      <img
+        src="https://images.unsplash.com/photo-1553909489-cd47e0ef937f?w=900"
+        alt="Kelapa muda segar">
 
       <div class="about-text">
-        <div class="tagline">Tentang Kami</div>
-        <h2>Es Teh Pribumi Cabang Karasak</h2>
-
+        <h2>Tentang Usaha Kami</h2>
         <p>
-          Es Teh Pribumi Cabang Karasak merupakan usaha
-          minuman yang menyediakan berbagai pilihan es teh
-          dengan cita rasa yang menyegarkan dan harga
-          yang terjangkau.
+          Es Kelapa Muda Gula Aren merupakan usaha minuman
+          yang menawarkan kesegaran kelapa muda dengan cita
+          rasa manis alami dari gula aren. Kami menyediakan
+          beberapa pilihan minuman yang cocok dinikmati saat
+          cuaca panas maupun saat bersantai.
         </p>
-
         <p>
-          Kami menghadirkan beberapa varian minuman,
-          mulai dari es teh original hingga perpaduan
-          rasa buah, madu, susu, dan yakult.
+          Dengan pilihan menu yang sederhana dan harga
+          terjangkau, kami ingin memberikan pengalaman
+          menikmati minuman kelapa yang segar dan nikmat
+          bagi setiap pelanggan.
         </p>
-
-        <div class="about-points">
-          <span class="point">Harga Bersahabat</span>
-          <span class="point">Banyak Pilihan Rasa</span>
-          <span class="point">Segar dan Nikmat</span>
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- DAFTAR MENU -->
-  <section class="menu-section" id="menu">
-    <div class="container">
+  <!-- KATALOG PRODUK -->
+  <section class="products" id="produk">
+    <div class="section-title">
+      <h2>Menu Pilihan Kami</h2>
+      <p>Pilih minuman favoritmu dan nikmati kesegarannya!</p>
+    </div>
 
-      <div class="section-title">
-        <small>Menu Favorit</small>
-        <h2>Pilihan Menu Kami</h2>
-        <p>Pilih varian favoritmu dan nikmati kesegarannya!</p>
+    <div class="product-grid">
+
+      <!-- PRODUK 1 -->
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=800"
+          alt="Es Kelapa Muda Gula Aren">
+
+        <div class="product-info">
+          <h3>Es Kelapa Muda Gula Aren</h3>
+          <p>
+            Perpaduan kelapa muda segar dengan manis
+            dan aroma khas gula aren.
+          </p>
+          <div class="price">Rp7.000 – Rp9.000</div>
+          <a class="btn"
+             href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20Es%20Kelapa%20Muda%20Gula%20Aren."
+             target="_blank">
+            Pesan Menu
+          </a>
+        </div>
       </div>
 
-      <div class="menu-grid">
+      <!-- PRODUK 2 -->
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1547595628-c61a29f496f0?w=800"
+          alt="Es Kelapa Susu">
 
-        <div class="menu-card">
-          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=600&q=85" alt="Es Teh Medium">
-          <div class="menu-info">
-            <h3>Es Teh Medium</h3>
-            <p>Es teh original yang menyegarkan.</p>
-            <div class="price">Rp3.000</div>
-            <a class="order-small" href="https://wa.me/6281572309495?text=Halo%20Es%20Teh%20Pribumi%2C%20saya%20mau%20pesan%20Es%20Teh%20Medium.">Pesan Sekarang</a>
-          </div>
+        <div class="product-info">
+          <h3>Es Kelapa Susu</h3>
+          <p>
+            Kesegaran kelapa muda yang dipadukan
+            dengan rasa susu yang lembut.
+          </p>
+          <div class="price">Rp7.000 – Rp9.000</div>
+          <a class="btn"
+             href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20Es%20Kelapa%20Susu."
+             target="_blank">
+            Pesan Menu
+          </a>
         </div>
-
-        <div class="menu-card">
-          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=600&q=85" alt="Es Teh Jumbo">
-          <div class="menu-info">
-            <h3>Es Teh Jumbo</h3>
-            <p>Es teh original dengan ukuran jumbo.</p>
-            <div class="price">Rp5.000</div>
-            <a class="order-small" href="https://wa.me/6281572309495?text=Halo%20Es%20Teh%20Pribumi%2C%20saya%20mau%20pesan%20Es%20Teh%20Jumbo.">Pesan Sekarang</a>
-          </div>
-        </div>
-
-        <div class="menu-card">
-          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=85" alt="Es Teh Jeruk">
-          <div class="menu-info">
-            <h3>Es Teh Jeruk</h3>
-            <p>Perpaduan teh dan rasa jeruk.</p>
-            <div class="price">Rp7.000</div>
-            <a class="order-small" href="https://wa.me/6281572309495?text=Halo%20Es%20Teh%20Pribumi%2C%20saya%20mau%20pesan%20Es%20Teh%20Jeruk.">Pesan Sekarang</a>
-          </div>
-        </div>
-
-        <div class="menu-card">
-          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=600&q=85" alt="Es Teh Lemon">
-          <div class="menu-info">
-            <h3>Es Teh Lemon</h3>
-            <p>Kesegaran teh dengan sentuhan lemon.</p>
-            <div class="price">Rp7.000</div>
-            <a class="order-small" href="https://wa.me/6281572309495?text=Halo%20Es%20Teh%20Pribumi%2C%20saya%20mau%20pesan%20Es%20Teh%20Lemon.">Pesan Sekarang</a>
-          </div>
-        </div>
-
-        <div class="menu-card">
-          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=600&q=85" alt="Es Teh Madu">
-          <div class="menu-info">
-            <h3>Es Teh Madu</h3>
-            <p>Teh dengan perpaduan rasa madu.</p>
-            <div class="price">Rp7.000</div>
-            <a class="order-small" href="https://wa.me/6281572309495?text=Halo%20Es%20Teh%20Pribumi%2C%20saya%20mau%20pesan%20Es%20Teh%20Madu.">Pesan Sekarang</a>
-          </div>
-        </div>
-
-        <div class="menu-card">
-          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=85" alt="Es Teh Susu">
-          <div class="menu-info">
-            <h3>Es Teh Susu</h3>
-            <p>Perpaduan teh dan susu yang nikmat.</p>
-            <div class="price">Rp7.000</div>
-            <a class="order-small" href="https://wa.me/6281572309495?text=Halo%20Es%20Teh%20Pribumi%2C%20saya%20mau%20pesan%20Es%20Teh%20Susu.">Pesan Sekarang</a>
-          </div>
-        </div>
-
-        <div class="menu-card">
-          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=600&q=85" alt="Es Teh Yakult">
-          <div class="menu-info">
-            <h3>Es Teh Yakult</h3>
-            <p>Teh dengan perpaduan rasa yakult.</p>
-            <div class="price">Rp9.000</div>
-            <a class="order-small" href="https://wa.me/6281572309495?text=Halo%20Es%20Teh%20Pribumi%2C%20saya%20mau%20pesan%20Es%20Teh%20Yakult.">Pesan Sekarang</a>
-          </div>
-        </div>
-
-        <div class="menu-card">
-          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=85" alt="Es Teh Susu Lemon">
-          <div class="menu-info">
-            <h3>Es Teh Susu Lemon</h3>
-            <p>Perpaduan teh, susu, dan lemon.</p>
-            <div class="price">Rp9.000</div>
-            <a class="order-small" href="https://wa.me/6281572309495?text=Halo%20Es%20Teh%20Pribumi%2C%20saya%20mau%20pesan%20Es%20Teh%20Susu%20Lemon.">Pesan Sekarang</a>
-          </div>
-        </div>
-
       </div>
+
+      <!-- PRODUK 3 -->
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1580984969071-a8da5656c2fb?w=800"
+          alt="Dawegan">
+
+        <div class="product-info">
+          <h3>Dawegan</h3>
+          <p>
+            Kelapa muda segar dengan air kelapa
+            alami yang menyegarkan.
+          </p>
+          <div class="price">Rp7.000 – Rp9.000</div>
+          <a class="btn"
+             href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan%20Dawegan."
+             target="_blank">
+            Pesan Menu
+          </a>
+        </div>
+      </div>
+
     </div>
   </section>
 
-  <!-- PROMO / AJAKAN -->
-  <section>
-    <div class="container">
-      <div class="promo">
-        <h2>Segarnya Bikin Ketagihan!</h2>
-        <p>
-          Yuk, pilih menu favoritmu dan nikmati
-          kesegaran Es Teh Pribumi Cabang Karasak.
-        </p>
-        <a class="btn"
-          href="https://wa.me/6281572309495?text=Halo%20Es%20Teh%20Pribumi%2C%20saya%20ingin%20bertanya%20tentang%20menu.">
-          Hubungi Kami
-        </a>
-      </div>
+  <!-- KEUNGGULAN -->
+  <section class="flavor">
+    <h2>Kesegaran dalam Setiap Sajian</h2>
+    <p>
+      Pilihan minuman kelapa muda dengan rasa yang nikmat,
+      menyegarkan, dan harga yang ramah di kantong.
+    </p>
+
+    <div class="flavor-list">
+      <span>🥥 Kelapa Muda</span>
+      <span>🍯 Gula Aren</span>
+      <span>🥛 Susu</span>
+      <span>🧊 Es Segar</span>
     </div>
   </section>
 
   <!-- KONTAK -->
-  <section id="contact">
-    <div class="container">
-      <div class="section-title">
-        <small>Hubungi Kami</small>
-        <h2>Kunjungi dan Pesan Sekarang</h2>
-        <p>Kami tunggu kedatanganmu!</p>
+  <section id="kontak">
+    <div class="section-title">
+      <h2>Hubungi dan Kunjungi Kami</h2>
+      <p>Kami siap melayani pesanan Anda!</p>
+    </div>
+
+    <div class="contact">
+      <div>
+        <h2>Es Kelapa Muda Gula Aren</h2>
+        <p>
+          📍 Alamat: Jalan Genteng, Tanjungsari<br>
+          📱 WhatsApp: 082320419394<br>
+          🥥 Menu: Es Kelapa Muda Gula Aren,
+          Es Kelapa Susu, dan Dawegan.
+        </p>
       </div>
 
-      <div class="contact-content">
+      <div class="contact-box">
+        <h3>Ingin Menikmati Kesegarannya?</h3>
+        <p>
+          Hubungi kami melalui WhatsApp untuk
+          menanyakan menu dan melakukan pemesanan.
+        </p>
 
-        <div class="contact-card">
-          <h3>Informasi Usaha</h3>
-          <p><strong>Nama Usaha:</strong><br>Es Teh Pribumi Cabang Karasak</p>
-          <p><strong>Alamat:</strong><br>Tanjungsari Karasak</p>
-          <p><strong>WhatsApp:</strong><br>081572309495</p>
+        <a class="btn"
+           href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20menu%20Es%20Kelapa%20Muda."
+           target="_blank">
+          Chat WhatsApp
+        </a>
 
-          <a class="btn"
-            href="https://wa.me/6281572309495"
-            target="_blank">
-            Chat WhatsApp
-          </a>
-        </div>
+        <br><br>
 
-        <div class="contact-card">
-          <h3>Lokasi Kami</h3>
-          <p>
-            Temukan lokasi Es Teh Pribumi Cabang Karasak
-            melalui Google Maps.
-          </p>
-
-          <a class="btn"
-            href="https://www.google.com/maps/search/?api=1&query=Tanjungsari+Karasak"
-            target="_blank">
-            Lihat Lokasi
-          </a>
-        </div>
-
+        <a class="btn"
+           href="https://www.google.com/maps/search/?api=1&query=Jalan+Genteng+Tanjungsari"
+           target="_blank">
+          Lihat Lokasi
+        </a>
       </div>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer>
-    <p>
-      © 2026 <span>Es Teh Pribumi Cabang Karasak</span>.
-      Semua Hak Dilindungi.
-    </p>
-    <p>Segar, Nikmat, dan Bersahabat.</p>
+    <p>© 2026 Es Kelapa Muda Gula Aren.</p>
+    <p>Segarnya Kelapa Muda, Nikmatnya Setiap Tegukan 🥥</p>
   </footer>
 
   <!-- TOMBOL WHATSAPP MELAYANG -->
-  <a class="wa-float"
-    href="https://wa.me/6281572309495?text=Halo%20Es%20Teh%20Pribumi%2C%20saya%20ingin%20memesan."
-    target="_blank">
+  <a class="floating-wa"
+     href="https://wa.me/6282320419394?text=Halo%2C%20saya%20ingin%20memesan."
+     target="_blank">
     WhatsApp
   </a>
 
